@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sapiens - Анализ Финансовых Данных</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-brain"></i>
+                <span>Sapiens</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Главная</a></li>
+                <li><a href="#features" class="nav-link">Возможности</a></li>
+                <li><a href="#analysis" class="nav-link">Анализ данных</a></li>
+                <li><a href="#results" class="nav-link">Результаты</a></li>
+                <li><a href="#about" class="nav-link">О проекте</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Интеллектуальный анализ
+                    <span class="gradient-text">финансовых данных</span>
+                </h1>
+                <p class="hero-description">
+                    Современная платформа для глубокого анализа транзакций и выявления аномалий в финансовых операциях с использованием машинного обучения
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="startAnalysis()">
+                        <i class="fas fa-play"></i>
+                        Начать анализ
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="data-visualization">
+                    <div class="chart-container">
+                        <div class="chart-bar" style="height: 60%"></div>
+                        <div class="chart-bar" style="height: 80%"></div>
+                        <div class="chart-bar" style="height: 45%"></div>
+                        <div class="chart-bar" style="height: 90%"></div>
+                        <div class="chart-bar" style="height: 70%"></div>
+                    </div>
+                    <div class="floating-cards">
+                        <div class="card card-1">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Анализ трендов</span>
+                        </div>
+                        <div class="card card-2">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Детекция аномалий</span>
+                        </div>
+                        <div class="card card-3">
+                            <i class="fas fa-brain"></i>
+                            <span>ИИ прогнозы</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-background">
+            <div class="bg-grid"></div>
+            <div class="bg-gradient"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Возможности платформы</h2>
+                <p>Комплексные инструменты для анализа финансовых данных</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Обработка данных</h3>
+                    <p>Автоматическая обработка и очистка больших объемов транзакционных данных</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Поиск аномалий</h3>
+                    <p>Выявление подозрительных операций и нестандартных паттернов поведения</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3>Визуализация</h3>
+                    <p>Интерактивные графики и диаграммы для наглядного представления результатов</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-export"></i>
+                    </div>
+                    <h3>Отчеты</h3>
+                    <p>Генерация детальных отчетов с рекомендациями и выводами</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Analysis Section -->
+    <section id="analysis" class="analysis-section">
+        <div class="container">
+            <h2>Анализ финансовых данных</h2>
+            <div class="analysis-content">
+                <div class="upload-section">
+                    <h3>Загрузка данных</h3>
+                    <form id="uploadForm" class="upload-form">
+                        <div class="file-group">
+                            <label for="profiles">Профили клиентов (CSV/Parquet):</label>
+                            <input type="file" id="profiles" name="profiles" accept=".csv,.parquet" required>
+                        </div>
+                        <div class="file-group">
+                            <label for="transactions">Транзакции (CSV/Parquet):</label>
+                            <input type="file" id="transactions" name="transactions" accept=".csv,.parquet" multiple required>
+                        </div>
+                        <div class="file-group">
+                            <label for="transfers">Переводы (CSV/Parquet):</label>
+                            <input type="file" id="transfers" name="transfers" accept=".csv,.parquet" multiple required>
+                        </div>
+                        <button type="submit" class="btn-primary">Анализировать данные</button>
+                    </form>
+                    
+                    <div class="existing-data-section">
+                        <h4>Или использовать существующие данные</h4>
+                        <button id="analyzeExisting" class="btn-secondary">Анализировать данные из dataset</button>
+                    </div>
+                </div>
+                
+                <div class="results-section" id="analysisResults" style="display: none;">
+                    <h3>Результаты анализа</h3>
+                    <div class="results-summary">
+                        <div class="summary-item">
+                            <span class="summary-label">Обработано клиентов:</span>
+                            <span class="summary-value" id="clientsCount">0</span>
+                        </div>
+                    </div>
+                    <div class="results-table-container">
+                        <table id="resultsTable" class="results-table">
+                            <thead>
+                                <tr>
+                                    <th>Код клиента</th>
+                                    <th>Рекомендуемый продукт</th>
+                                    <th>Push-уведомление</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                    <div class="download-section">
+                        <button id="downloadResults" class="btn-primary">Скачать результаты (CSV)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="results">
+        <div class="container">
+            <div class="section-header">
+                <h2>Результаты анализа</h2>
+                <p>Ключевые метрики и показатели</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="60">0</div>
+                    <div class="stat-label">Клиентов проанализировано</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="15420">0</div>
+                    <div class="stat-label">Транзакций обработано</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="97">0</div>
+                    <div class="stat-label">% точность модели</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="23">0</div>
+                    <div class="stat-label">Аномалий выявлено</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>О проекте Sapiens</h2>
+                    <p>
+                        Sapiens - это инновационная платформа для анализа финансовых данных, 
+                        использующая современные алгоритмы машинного обучения для выявления 
+                        аномалий и паттернов в транзакционных данных.
+                    </p>
+                    <p>
+                        Наша система способна обрабатывать большие объемы данных, 
+                        выявлять подозрительные операции и предоставлять детальные 
+                        отчеты для принятия обоснованных решений.
+                    </p>
+                    <div class="tech-stack">
+                        <div class="tech-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-brain"></i>
+                            <span>Machine Learning</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Data Analysis</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <div class="window-controls">
+                                <span class="control close"></span>
+                                <span class="control minimize"></span>
+                                <span class="control maximize"></span>
+                            </div>
+                            <span class="window-title">analyzer.py</span>
+                        </div>
+                        <div class="code-content">
+                            <div class="code-line"><span class="keyword">import</span> pandas <span class="keyword">as</span> pd</div>
+                            <div class="code-line"><span class="keyword">from</span> sklearn.ensemble <span class="keyword">import</span> IsolationForest</div>
+                            <div class="code-line"></div>
+                            <div class="code-line"><span class="keyword">def</span> <span class="function">detect_anomalies</span>(data):</div>
+                            <div class="code-line">    model = IsolationForest()</div>
+                            <div class="code-line">    <span class="keyword">return</span> model.fit_predict(data)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-brain"></i>
+                    <span>Sapiens</span>
+                </div>
+                <p>&copy; 2024 Sapiens. Интеллектуальный анализ финансовых данных.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Loading Overlay -->
+    <div id="loading" class="loading-overlay">
+        <div class="loading-spinner">
+            <div class="spinner"></div>
+            <p>Анализируем данные...</p>
+        </div>
+    </div>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>

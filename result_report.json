@@ -1,0 +1,842 @@
+{
+  "1": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 25172.12,
+      "premium_card": 79898.91,
+      "credit_card": 171011.42,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 171011.42 ₸/мес"
+  },
+  "2": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 17108.7,
+      "premium_card": 104240.11,
+      "credit_card": 183698.99,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 11210.55,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 183698.99 ₸/мес"
+  },
+  "3": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 27036.85,
+      "premium_card": 56055.96,
+      "credit_card": 151482.89,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 151482.89 ₸/мес"
+  },
+  "4": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 24565.02,
+      "premium_card": 74400.52,
+      "credit_card": 167343.35,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 167343.35 ₸/мес"
+  },
+  "5": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 25335.98,
+      "premium_card": 103793.1,
+      "credit_card": 175595.15,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 7572.51,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 175595.15 ₸/мес"
+  },
+  "6": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 23060.57,
+      "premium_card": 80302.48,
+      "credit_card": 191135.99,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 191135.99 ₸/мес"
+  },
+  "7": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 9404.17,
+      "premium_card": 112469.93,
+      "credit_card": 188591.27,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 44685.58,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 188591.27 ₸/мес"
+  },
+  "8": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 9132.13,
+      "premium_card": 129586.25,
+      "credit_card": 246459.84,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 1455.61,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 246459.84 ₸/мес"
+  },
+  "9": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 8931.19,
+      "premium_card": 117828.43,
+      "credit_card": 211712.22,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 30925.88,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 211712.22 ₸/мес"
+  },
+  "10": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 7957.44,
+      "premium_card": 121670.75,
+      "credit_card": 216694.78,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 5739.05,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 216694.78 ₸/мес"
+  },
+  "11": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 9177.93,
+      "premium_card": 120335.38,
+      "credit_card": 227852.06,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 32290.19,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 227852.06 ₸/мес"
+  },
+  "12": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 10719.01,
+      "premium_card": 86269.12,
+      "credit_card": 177864.7,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 800.16,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 177864.7 ₸/мес"
+  },
+  "13": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 9625.45,
+      "premium_card": 45802.37,
+      "credit_card": 129712.68,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 129712.68 ₸/мес"
+  },
+  "14": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 6477.03,
+      "premium_card": 63584.48,
+      "credit_card": 170282.77,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 170282.77 ₸/мес"
+  },
+  "15": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 7489.29,
+      "premium_card": 64894.12,
+      "credit_card": 167661.13,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 167661.13 ₸/мес"
+  },
+  "16": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 11814.08,
+      "premium_card": 44416.27,
+      "credit_card": 119824.69,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 119824.69 ₸/мес"
+  },
+  "17": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 7336.0,
+      "premium_card": 63221.82,
+      "credit_card": 158877.78,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 158877.78 ₸/мес"
+  },
+  "18": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 6546.15,
+      "premium_card": 67265.2,
+      "credit_card": 180525.07,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 180525.07 ₸/мес"
+  },
+  "19": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 8779.58,
+      "premium_card": 67964.68,
+      "credit_card": 176456.02,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 176456.02 ₸/мес"
+  },
+  "20": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 10643.61,
+      "premium_card": 64173.66,
+      "credit_card": 173551.9,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 173551.9 ₸/мес"
+  },
+  "21": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 9936.24,
+      "premium_card": 85889.72,
+      "credit_card": 173709.37,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 15828.47,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 173709.37 ₸/мес"
+  },
+  "22": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 10512.55,
+      "premium_card": 66687.2,
+      "credit_card": 181205.23,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 181205.23 ₸/мес"
+  },
+  "23": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 10106.84,
+      "premium_card": 65697.03,
+      "credit_card": 178511.72,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 178511.72 ₸/мес"
+  },
+  "24": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 10391.02,
+      "premium_card": 71946.64,
+      "credit_card": 193019.84,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 193019.84 ₸/мес"
+  },
+  "25": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 12228.68,
+      "premium_card": 69111.69,
+      "credit_card": 169470.86,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 169470.86 ₸/мес"
+  },
+  "26": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 28630.35,
+      "premium_card": 79681.49,
+      "credit_card": 170691.11,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 170691.11 ₸/мес"
+  },
+  "27": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 22108.67,
+      "premium_card": 76197.15,
+      "credit_card": 180671.85,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 180671.85 ₸/мес"
+  },
+  "28": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 21888.01,
+      "premium_card": 74385.78,
+      "credit_card": 165157.74,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 165157.74 ₸/мес"
+  },
+  "29": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 23628.8,
+      "premium_card": 77596.65,
+      "credit_card": 194177.96,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 194177.96 ₸/мес"
+  },
+  "30": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 25164.22,
+      "premium_card": 80076.07,
+      "credit_card": 202680.42,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 202680.42 ₸/мес"
+  },
+  "31": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 11616.8,
+      "premium_card": 97168.13,
+      "credit_card": 177854.56,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 8474.18,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 177854.56 ₸/мес"
+  },
+  "32": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 11766.72,
+      "premium_card": 115488.65,
+      "credit_card": 252837.22,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 19433.42,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 252837.22 ₸/мес"
+  },
+  "33": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 9272.43,
+      "premium_card": 75569.38,
+      "credit_card": 193462.96,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 1327.76,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 193462.96 ₸/мес"
+  },
+  "34": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 10796.1,
+      "premium_card": 72757.82,
+      "credit_card": 190436.95,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 190436.95 ₸/мес"
+  },
+  "35": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 12138.65,
+      "premium_card": 110955.24,
+      "credit_card": 244098.89,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 8066.56,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 244098.89 ₸/мес"
+  },
+  "36": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 10676.27,
+      "premium_card": 68418.59,
+      "credit_card": 171649.98,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 938.62,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 171649.98 ₸/мес"
+  },
+  "37": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 8944.99,
+      "premium_card": 70856.6,
+      "credit_card": 184847.47,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 3121.58,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 184847.47 ₸/мес"
+  },
+  "38": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 12168.6,
+      "premium_card": 113931.15,
+      "credit_card": 248647.46,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 67689.8,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 248647.46 ₸/мес"
+  },
+  "39": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 9880.37,
+      "premium_card": 92372.66,
+      "credit_card": 175498.43,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 8223.53,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 175498.43 ₸/мес"
+  },
+  "40": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 12077.92,
+      "premium_card": 73468.47,
+      "credit_card": 203317.59,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 203317.59 ₸/мес"
+  },
+  "41": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 9568.85,
+      "premium_card": 98554.28,
+      "credit_card": 191028.48,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 6208.78,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 191028.48 ₸/мес"
+  },
+  "42": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 13102.91,
+      "premium_card": 115147.38,
+      "credit_card": 261787.0,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 27897.54,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 261787.0 ₸/мес"
+  },
+  "43": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 8307.92,
+      "premium_card": 68343.45,
+      "credit_card": 179843.21,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 179843.21 ₸/мес"
+  },
+  "44": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 10126.5,
+      "premium_card": 69781.41,
+      "credit_card": 180770.17,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 180770.17 ₸/мес"
+  },
+  "45": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 15390.23,
+      "premium_card": 125237.48,
+      "credit_card": 403896.59,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 403896.59 ₸/мес"
+  },
+  "46": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 9191.24,
+      "premium_card": 69716.49,
+      "credit_card": 184531.25,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 184531.25 ₸/мес"
+  },
+  "47": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 17354.51,
+      "premium_card": 72732.41,
+      "credit_card": 181186.01,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 181186.01 ₸/мес"
+  },
+  "48": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 10374.53,
+      "premium_card": 70350.37,
+      "credit_card": 169867.17,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 169867.17 ₸/мес"
+  },
+  "49": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 24539.68,
+      "premium_card": 103212.36,
+      "credit_card": 183655.62,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 8463.6,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 183655.62 ₸/мес"
+  },
+  "50": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 13373.89,
+      "premium_card": 109272.07,
+      "credit_card": 242364.55,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 37057.25,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 242364.55 ₸/мес"
+  },
+  "51": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 9517.98,
+      "premium_card": 91768.81,
+      "credit_card": 171023.73,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 10260.19,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 171023.73 ₸/мес"
+  },
+  "52": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 17090.38,
+      "premium_card": 105268.45,
+      "credit_card": 240368.97,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 35481.07,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 240368.97 ₸/мес"
+  },
+  "53": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 12285.35,
+      "premium_card": 91553.42,
+      "credit_card": 187376.18,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 7935.2,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 187376.18 ₸/мес"
+  },
+  "54": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 42297.04,
+      "premium_card": 122735.19,
+      "credit_card": 280624.38,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 40415.43,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 280624.38 ₸/мес"
+  },
+  "55": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 11916.13,
+      "premium_card": 104731.68,
+      "credit_card": 227435.5,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 37089.05,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 227435.5 ₸/мес"
+  },
+  "56": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 22594.19,
+      "premium_card": 78171.88,
+      "credit_card": 190060.29,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 190060.29 ₸/мес"
+  },
+  "57": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 11949.23,
+      "premium_card": 112302.84,
+      "credit_card": 251358.2,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 25714.48,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 251358.2 ₸/мес"
+  },
+  "58": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 8347.71,
+      "premium_card": 73748.14,
+      "credit_card": 188929.88,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 188929.88 ₸/мес"
+  },
+  "59": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 9758.34,
+      "premium_card": 115337.5,
+      "credit_card": 241475.7,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 48582.57,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 241475.7 ₸/мес"
+  },
+  "60": {
+    "best_product": "credit_card",
+    "benefits": {
+      "travel_card": 10269.84,
+      "premium_card": 73046.52,
+      "credit_card": 180492.15,
+      "fx_exchange": 0.0,
+      "cash_loan": 1.0,
+      "deposits": 0.0,
+      "investments": 0.0,
+      "gold": 0.0
+    },
+    "reasoning": "Выбран продукт credit_card с выгодой 180492.15 ₸/мес"
+  }
+}
